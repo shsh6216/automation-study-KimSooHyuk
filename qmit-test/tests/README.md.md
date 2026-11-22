@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-## 1. 실행환경 준비 방법
-=======
 ## 첫번째 pytest -v 결과
 test_login.py::test_로그인_성공[chromium] PASSED                                                                                                                                                                                             [ 11%]
 test_login.py::test_틀린_비밀번호[chromium] PASSED                                                                                                                                                                                           [ 22%]
@@ -35,4 +32,3 @@ def test_로그인_성공(page:Page):
     
     expect(page.get_by_role("button", name="마이페이지")).to_be_visible()
     assert page.url == f"{BASE_URL}/"
->>>>>>> 581fe8f (4주차 액션과검증)
